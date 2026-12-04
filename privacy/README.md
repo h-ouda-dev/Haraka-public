@@ -1,13 +1,13 @@
 # Haraka: Privacy Policy
 
-Effective date: 27 November 2026
+Effective date: 4 December 2026
 
 Haraka is an Arabic phonics game for children aged 2 to 7. This policy says what the app does and does not do with information. It is written for parents and guardians. "We" means the people who make Haraka.
 
 ## In short
 
 - Haraka has no accounts, no ads, and no analytics or tracking of any kind.
-- The app asks for no microphone, camera, location, contacts or file access. Its only permissions are the ones Google Play's purchase system needs: billing, and internet access, which that system uses to reach Google Play. The app's own code never connects to the internet.
+- The app asks for no microphone, camera, location, contacts or file access. Its only permissions come with Google Play's purchase system: billing, and seeing whether the device is connected to a network. The app has no internet access: neither its own code nor anything built into it can connect to the internet. Purchases go through the Google Play app on your device.
 - Everything the app saves stays on your device, unless you yourself send a child's progress to another device, save it as a file, or print or share a practice sheet or a certificate with your child's name on it (below). We never receive it.
 - The app never records your child.
 
@@ -16,7 +16,7 @@ Haraka is an Arabic phonics game for children aged 2 to 7. This policy says what
 To work, the app keeps the following in its own private storage on the device:
 
 - For each child you add (up to four): a nickname, which is optional; that nickname written in Arabic letters, used for a writing activity; a bird picture; an age band (2, 3, 4 to 5, or 6 to 7); and your setup answers (whether the child speaks Arabic, whether they read Arabic letters, and the language instructions are spoken in).
-- Each child's progress: levels finished and stars, what the stars have won (what the child's bird wears, which of the game's animal friends have joined, which one the child chose to play with and what each of them wears, each day's games, a badge for each world finished), a sticker for each practice sheet you mark as done, how well each sound and word is known, and minutes played each day.
+- Each child's progress: levels finished and stars, what the stars have won (what the child's bird wears, which of the game's animal friends have joined, which one the child chose to play with and what each of them wears, each day's games, a badge for each world finished), a sticker for each practice sheet you mark as done, the words your child has found in Let's explore (for its book of words), how well each sound and word is known, and minutes played each day.
 - App settings: the language of the parent area, the daily time limit, which child played last, whether the family plan is active, and the paper size for practice sheets.
 
 The app does not ask for your child's real name, date of birth, photo, email address, phone number or any other contact detail. A nickname is enough, and you can leave it empty.
@@ -41,7 +41,7 @@ To print, the app opens your device's own print dialog, and your device's print 
 
 - Speech. The app speaks with the text-to-speech voice built into your device. The words to say are handed to that voice on the device. In the "My Name" activity this includes your child's nickname. The voice is part of your device, not part of Haraka, and is covered by its maker's privacy policy. The app's own code sends nothing over the internet.
 - Backups. The app's data is left out of Android's cloud backup, so it is not copied to Google Drive. If you set up a new device by copying directly from your old one, Android may copy the app's data across to your new device.
-- Purchases. The family plan is bought through Google Play, behind the parental gate. Google handles the payment under its own privacy policy, and we never see your payment details. To know whether the plan is active, the app asks Google Play on your device and keeps the answer there. Google Play's purchase component, which is built into the app, can send Google technical information about purchases, such as whether a purchase went through. That is covered by Google's privacy policy and contains nothing the app keeps about your child.
+- Purchases. The family plan is bought through Google Play, behind the parental gate. Google handles the payment under its own privacy policy, and we never see your payment details. To know whether the plan is active, the app asks Google Play on your device and keeps the answer there. Google Play, on your device, can send Google technical information about purchases, such as whether a purchase went through; the purchase component built into the app has no internet access of its own. That is covered by Google's privacy policy and contains nothing the app keeps about your child.
 
 ## Children's privacy
 
@@ -74,14 +74,14 @@ Questions about this policy or about the app: has.ouda.business@gmail.com
 
 # حركة: سياسة الخصوصية
 
-تاريخ السريان: 27 نوفمبر 2026
+تاريخ السريان: 4 ديسمبر 2026
 
 «حركة» لعبة لتعليم أصوات الحروف العربية للأطفال من عمر سنتين إلى سبع سنوات. توضّح هذه السياسة ما يفعله التطبيق بالمعلومات وما لا يفعله، وهي موجّهة إلى الوالدين وأولياء الأمور. والمقصود بـ«نحن» صانعو «حركة».
 
 ## باختصار
 
 - لا حسابات في «حركة»، ولا إعلانات، ولا أي نوع من التحليلات أو التتبّع.
-- لا يطلب التطبيق الميكروفون ولا الكاميرا ولا الموقع ولا جهات الاتصال ولا الوصول إلى الملفات. أذوناته الوحيدة هي ما يحتاجه نظام الشراء في Google Play: الفوترة، والوصول إلى الإنترنت الذي يستخدمه ذلك النظام للاتصال بـGoogle Play. أما شيفرة التطبيق نفسها فلا تتصل بالإنترنت أبدًا.
+- لا يطلب التطبيق الميكروفون ولا الكاميرا ولا الموقع ولا جهات الاتصال ولا الوصول إلى الملفات. أذوناته الوحيدة تأتي مع نظام الشراء في Google Play: الفوترة، ومعرفة هل الجهاز متصل بشبكة. وليس للتطبيق وصول إلى الإنترنت: لا تستطيع شيفرته ولا أي شيء مدمج فيه الاتصال بالإنترنت. وتتمّ عمليات الشراء عبر تطبيق Google Play على جهازكم.
 - كل ما يحفظه التطبيق يبقى على جهازكم، إلا إذا أرسلتم بأنفسكم تقدّم طفل إلى جهاز آخر أو حفظتموه في ملف، أو طبعتم ورقة تدريب أو شهادة عليها اسم طفلكم أو شاركتموها (أدناه)، ولا يصل إلينا شيء منه.
 - لا يسجّل التطبيق صوت طفلكم أبدًا.
 
@@ -90,7 +90,7 @@ Questions about this policy or about the app: has.ouda.business@gmail.com
 ليعمل التطبيق، يحفظ ما يلي في مساحته الخاصة على الجهاز:
 
 - لكل طفل تضيفونه (حتى أربعة أطفال): اسم مستعار، وهو اختياري؛ وكتابة هذا الاسم بالحروف العربية، لنشاط الكتابة؛ وصورة طائر؛ والفئة العمرية (سنتان، أو 3، أو من 4 إلى 5، أو من 6 إلى 7)؛ وإجاباتكم عند الإعداد (هل يتكلم الطفل العربية، وهل يقرأ الحروف العربية، ولغة التعليمات المنطوقة).
-- تقدّم كل طفل: المستويات المنجزة والنجوم، وما ناله بالنجوم (ما يلبسه طائره، ومن جاء من أصحاب اللعبة من الحيوانات، ومن اختاره الطفل منهم ليلعب معه، وما يلبسه كل منهم، وألعاب كل يوم، ووسام لكل عالم أنهاه)، وملصق لكل ورقة تدريب تشيرون إلى أنها أُنجزت، ومدى إتقان كل صوت وكلمة، ودقائق اللعب في كل يوم.
+- تقدّم كل طفل: المستويات المنجزة والنجوم، وما ناله بالنجوم (ما يلبسه طائره، ومن جاء من أصحاب اللعبة من الحيوانات، ومن اختاره الطفل منهم ليلعب معه، وما يلبسه كل منهم، وألعاب كل يوم، ووسام لكل عالم أنهاه)، وملصق لكل ورقة تدريب تشيرون إلى أنها أُنجزت، والكلمات التي وجدها طفلكم في «هيّا نتجوّل» (لكتاب كلماته)، ومدى إتقان كل صوت وكلمة، ودقائق اللعب في كل يوم.
 - إعدادات التطبيق: لغة منطقة الوالدين، والحدّ اليومي لوقت اللعب، ومن لعب آخر مرة، وهل الخطة العائلية مفعّلة، ومقاس الورق لأوراق التدريب.
 
 لا يطلب التطبيق اسم طفلكم الحقيقي ولا تاريخ ميلاده ولا صورته ولا بريده الإلكتروني ولا رقم هاتفه ولا أي وسيلة اتصال أخرى. يكفي اسم مستعار، ويمكن تركه فارغًا.
@@ -115,7 +115,7 @@ Questions about this policy or about the app: has.ouda.business@gmail.com
 
 - النطق. ينطق التطبيق بصوت تحويل النص إلى كلام المدمج في جهازكم. تُسلَّم الكلمات المراد نطقها إلى ذلك الصوت على الجهاز، ومنها في نشاط «اسمي» الاسم المستعار لطفلكم. هذا الصوت جزء من جهازكم وليس جزءًا من «حركة»، وتسري عليه سياسة الخصوصية الخاصة بصانعه. أما شيفرة التطبيق نفسها فلا ترسل شيئًا عبر الإنترنت.
 - النسخ الاحتياطي. بيانات التطبيق مستثناة من النسخ الاحتياطي السحابي في أندرويد، فلا تُنسخ إلى Google Drive. وإذا أعددتم جهازًا جديدًا بالنسخ المباشر من جهازكم القديم، فقد ينقل أندرويد بيانات التطبيق إلى جهازكم الجديد.
-- الشراء. تُشترى الخطة العائلية عبر Google Play، خلف بوابة الوالدين. تتولى Google الدفع وفق سياسة الخصوصية الخاصة بها، ولا نرى بيانات الدفع أبدًا. ولمعرفة هل الخطة مفعّلة، يسأل التطبيقُ Google Play على جهازكم ويحفظ الجواب عليه. ويمكن لمكوّن الشراء من Google Play، المدمج في التطبيق، أن يرسل إلى Google معلومات تقنية عن عمليات الشراء، مثل هل تمّت عملية الشراء. ويخضع ذلك لسياسة الخصوصية الخاصة بـGoogle، ولا يتضمن شيئًا مما يحفظه التطبيق عن طفلكم.
+- الشراء. تُشترى الخطة العائلية عبر Google Play، خلف بوابة الوالدين. تتولى Google الدفع وفق سياسة الخصوصية الخاصة بها، ولا نرى بيانات الدفع أبدًا. ولمعرفة هل الخطة مفعّلة، يسأل التطبيقُ Google Play على جهازكم ويحفظ الجواب عليه. ويمكن لـGoogle Play على جهازكم أن يرسل إلى Google معلومات تقنية عن عمليات الشراء، مثل هل تمّت عملية الشراء، أما مكوّن الشراء المدمج في التطبيق فليس له وصول إلى الإنترنت. ويخضع ذلك لسياسة الخصوصية الخاصة بـGoogle، ولا يتضمن شيئًا مما يحفظه التطبيق عن طفلكم.
 
 ## خصوصية الأطفال
 
