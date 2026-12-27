@@ -46,9 +46,12 @@ a { color:inherit; }
 
 /* The yellow of the app's icon, ending in a hill as the maps' ground does. */
 .sun { background:var(--sun); color:var(--on-sun); border-radius:0 0 50% 50% / 0 0 44px 44px; }
-.top { max-width:1080px; margin:0 auto; padding:18px var(--pad) 52px; display:grid; gap:44px; }
+.top { position:relative; max-width:1080px; margin:0 auto; padding:18px var(--pad) 52px; display:grid; gap:44px; }
 .brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:1.5rem; line-height:1; margin-bottom:20px; }
 .brand img { width:56px; height:56px; border-radius:15px; display:block; box-shadow:0 0 0 3px #fff; }
+.lang { position:absolute; top:24px; inset-inline-end:var(--pad); display:grid; place-items:center; min-height:44px; padding:0 18px; border-radius:22px;
+        background:var(--card); color:var(--ink); font-weight:700; line-height:1; text-decoration:none; }
+.lang:active { transform:scale(.97); }
 h1 { font-weight:800; font-size:clamp(2.6rem, 13vw, 4.75rem); line-height:1; letter-spacing:-.015em; }
 [dir=rtl] h1 { letter-spacing:0; line-height:1.22; font-size:clamp(2.5rem, 12.4vw, 4.5rem); }
 h1 span { display:block; }
@@ -105,6 +108,7 @@ h1 span { display:block; }
   .sun { border-radius:0 0 50% 50% / 0 0 80px 80px; }
   .top { grid-template-columns:1.15fr 1fr; align-items:center; gap:56px; padding-top:40px; padding-bottom:84px; min-height:min(690px, 92vh); }
   .brand { margin-bottom:30px; }
+  .lang { top:46px; }
   .demo { width:400px; }
   .bird { height:138px; top:-44px; }
   .pic { width:190px; height:190px; }
@@ -121,6 +125,7 @@ h1 span { display:block; }
 <body>
 <main>
   <div class="sun"><section class="top">
+    <a class="lang" id="lang" href="?lang=ar" lang="ar" hreflang="ar">العربية</a>
     <div>
       <div class="brand"><img src="icon.png" alt="" width="56" height="56"><span data-t="name">Haraka</span></div>
       <h1 id="h1"><span>Learn Arabic</span><span>by playing</span></h1>
@@ -191,6 +196,11 @@ h1 span { display:block; }
   $("[data-t]").forEach(function (e) { e.textContent = t[e.getAttribute("data-t")]; });
   $(".get img").forEach(function (e) { e.src = "badges/" + lang + ".png"; e.alt = t.badge; });
   if (lang === "ar") document.getElementById("privacy").href = "../privacy/#ar";
+  // The button to the other language; where the visitor came from goes along.
+  var other = lang === "ar" ? "en" : "ar", swap = document.getElementById("lang"), kept = new URLSearchParams(location.search);
+  kept.set("lang", other);
+  swap.href = "?" + kept; swap.lang = swap.hreflang = other;
+  swap.textContent = other === "ar" ? "العربية" : "English";
   var strip = document.getElementById("shots");
   strip.setAttribute("aria-label", t.shots);
   t.alts.forEach(function (alt, n) {
@@ -237,7 +247,9 @@ h1 span { display:block; }
     var known = host.match(/(instagram|facebook|tiktok|reddit|youtube|whatsapp|google|linkedin)\./);
     return known ? known[1] : "website";
   }
-  var tags = "&utm_source=" + (clean(params.get("from")) || guess()) +
+  var source = clean(params.get("from")) || guess();
+  if (source !== "website") { kept.set("from", source); swap.href = "?" + kept; }
+  var tags = "&utm_source=" + source +
     "&utm_campaign=" + (clean(params.get("campaign") || params.get("utm_campaign")) || "download_page");
   var web = "https://play.google.com/store/apps/details?id=com.app.haraka" + tags;
   $(".get").forEach(function (a) { a.href = web; });
