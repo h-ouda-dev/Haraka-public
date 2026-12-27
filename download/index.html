@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Haraka on Google Play</title>
+<meta name="description" content="Letters, sounds and first Arabic words through play. For ages 2 to 10. Free to start, no ads. For Android.">
+<link rel="canonical" href="https://h-ouda-dev.github.io/Haraka-public/download/">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="preload" href="fonts/baloo-bhaijaan-2.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#FFC93C" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2A2342" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Haraka: learn Arabic by playing">
+<meta property="og:description" content="Letters, sounds and first Arabic words through play. Ages 2 to 10. For Android.">
+<meta property="og:url" content="https://h-ouda-dev.github.io/Haraka-public/download/">
+<meta property="og:image" content="https://h-ouda-dev.github.io/Haraka-public/download/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--
+  Haraka's download page: one job, the Google Play button.
+
+  Links to share:   …/download/?from=instagram        (any short name: flyer, whatsapp, school)
+                    …/download/?from=instagram&campaign=eid
+  The name goes to Google Play as utm_source (and utm_campaign). Nothing is counted here: no cookies,
+  no analytics, no requests to other sites (YouTube is loaded only when the video is tapped).
+
+  Languages: en, ar (the phone's; ?lang=ar forces one). Texts are in T below.
+-->
+<style>
+@font-face { font-family:Baloo; src:url(fonts/baloo-bhaijaan-2.woff2) format("woff2"); font-weight:400 800; font-display:swap; }
+:root {
+  --page:#FFF8EC; --sun:#FFC93C; --on-sun:#33324A; --soft-sun:#4F4648; --ink:#33324A; --soft:#66657D; --link:#7A3FC4;
+  --card:#FFFFFF; --edge:#E4E1EE; --focus:#7A3FC4; --pad:max(22px, env(safe-area-inset-left));
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page:#1B172B; --sun:#2A2342; --on-sun:#FFF8EC; --soft-sun:#D2CCE4; --ink:#FFF8EC; --soft:#B9B3CE; --link:#CBA6FF;
+          --card:#352D52; --edge:#231D38; --focus:#FFC93C; }
+}
+* { box-sizing:border-box; margin:0; }
+html { -webkit-text-size-adjust:100%; }
+body { font:500 1.0625rem/1.45 Baloo, system-ui, sans-serif; color:var(--ink); background:var(--page); overflow-x:hidden; }
+a { color:inherit; }
+:focus-visible { outline:3px solid var(--focus); outline-offset:4px; border-radius:12px; }
+
+/* The yellow of the app's icon, ending in a hill as the maps' ground does. */
+.sun { background:var(--sun); color:var(--on-sun); border-radius:0 0 50% 50% / 0 0 44px 44px; }
+.top { max-width:1080px; margin:0 auto; padding:18px var(--pad) 52px; display:grid; gap:44px; }
+.brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:1.5rem; line-height:1; margin-bottom:20px; }
+.brand img { width:56px; height:56px; border-radius:15px; display:block; box-shadow:0 0 0 3px #fff; }
+h1 { font-weight:800; font-size:clamp(2.6rem, 13vw, 4.75rem); line-height:1; letter-spacing:-.015em; }
+[dir=rtl] h1 { letter-spacing:0; line-height:1.22; font-size:clamp(2.5rem, 12.4vw, 4.5rem); }
+h1 span { display:block; }
+.sub { font-size:1.125rem; line-height:1.35; color:var(--soft-sun); margin-top:12px; max-width:25em; text-wrap:pretty; }
+.get { display:block; width:min(100%, 276px); margin-top:20px; }
+.get img { display:block; width:100%; height:auto; }
+.get:active { transform:scale(.98); }
+.facts { margin-top:12px; font-weight:700; }
+.phones { color:var(--soft-sun); font-size:.9375rem; }
+.iphone .phones { color:var(--ink); background:var(--card); border-radius:16px; padding:12px 16px; margin-top:12px; max-width:26em; font-size:1rem; }
+.scan { display:none; }
+
+/* The game: three sounds slide together into a word, and its picture comes. Always right to left. */
+.demo { position:relative; width:min(100%, 340px); margin:0 auto; padding-top:54px; direction:rtl; }
+.bird { position:absolute; z-index:1; top:-22px; left:14px; width:auto; height:112px; }
+.stage { background:var(--card); border-radius:32px; padding:22px 20px 24px; border-bottom:7px solid var(--edge); display:grid; justify-items:center; gap:14px; }
+.pic { width:148px; height:148px; display:block; object-fit:contain; transition:transform .45s cubic-bezier(.2,.9,.3,1.4), opacity .2s; }
+.word { position:relative; width:100%; height:98px; font-weight:700; font-size:2.9rem; line-height:1; color:#fff; }
+.word span { position:absolute; top:0; display:grid; place-items:center; height:92px; border-radius:22px; padding-top:20px; transition:transform .5s cubic-bezier(.5,0,.2,1), opacity .18s; }
+.s { width:28%; left:36%; }
+.s:nth-child(1) { background:#A8410B; box-shadow:0 6px 0 #7A2E06; }
+.s:nth-child(2) { background:#7A3FC4; box-shadow:0 6px 0 #572B8F; }
+.s:nth-child(3) { background:#0B7A70; box-shadow:0 6px 0 #07564F; }
+.w { padding-top:var(--drop, 35px) !important; left:15%; width:70%; background:#2B7D38; box-shadow:0 6px 0 #1D5A27; }
+/* together */
+.s { opacity:0; }
+.s:nth-child(1) { transform:translateX(72%); }
+.s:nth-child(3) { transform:translateX(-72%); }
+.apart .s { opacity:1; }
+.apart .s:nth-child(1) { transform:translateX(122%); }
+.apart .s:nth-child(3) { transform:translateX(-122%); }
+.near .s { opacity:1; }
+.apart .w, .near .w { opacity:0; transform:scale(.92); }
+.apart .pic, .near .pic { opacity:0; transform:scale(.5); }
+
+/* The promo video: a picture of ours until it is tapped, and only then YouTube. */
+.film { max-width:calc(760px + 2 * var(--pad)); margin:0 auto; padding:36px var(--pad) 0; }
+.play { position:relative; display:block; aspect-ratio:16/9; border-radius:24px; overflow:hidden; background:#7B48EA; }
+.play img, .play iframe { position:absolute; inset:0; width:100%; height:100%; border:0; display:block; }
+.play i { position:absolute; left:0; right:0; bottom:6%; margin:auto; width:clamp(52px, 16%, 92px); aspect-ratio:1; border-radius:50%; background:#fff; display:grid; place-items:center; box-shadow:0 5px 0 #4B1FA8; }
+.play i svg { width:46%; height:46%; transform:translateX(6%); }
+
+.shots { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x proximity; padding:36px var(--pad) 26px; scrollbar-width:none; }
+.shots::-webkit-scrollbar { display:none; }
+.shots img { flex:none; width:min(58vw, 236px); height:auto; aspect-ratio:9/16; border-radius:22px; scroll-snap-align:center; background:var(--edge); }
+
+.end { max-width:1080px; margin:0 auto; padding:10px var(--pad) calc(30px + env(safe-area-inset-bottom)); display:grid; justify-items:center; text-align:center; }
+.end .get { margin:0 0 26px; }
+.small { color:var(--soft); font-size:.875rem; max-width:44em; }
+.small a { display:inline-block; padding:10px 0; color:var(--link); font-weight:600; }
+
+@media (min-width:860px) {
+  .sun { border-radius:0 0 50% 50% / 0 0 80px 80px; }
+  .top { grid-template-columns:1.15fr 1fr; align-items:center; gap:56px; padding-top:40px; padding-bottom:84px; min-height:min(690px, 92vh); }
+  .brand { margin-bottom:30px; }
+  .demo { width:400px; }
+  .bird { height:138px; top:-44px; }
+  .pic { width:190px; height:190px; }
+  .shots { padding-inline:max(var(--pad), calc((100vw - 1080px) / 2 + 22px)); gap:18px; }
+}
+@media (min-width:860px) and (hover:hover) {
+  .scan { display:flex; align-items:center; gap:16px; margin-top:24px; font-weight:600; }
+  .scan img { width:164px; height:164px; padding:14px; background:#fff; border-radius:18px; }
+  .scan span { max-width:10em; line-height:1.3; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="sun"><section class="top">
+    <div>
+      <div class="brand"><img src="icon.png" alt="" width="56" height="56"><span data-t="name">Haraka</span></div>
+      <h1 id="h1"><span>Learn Arabic</span><span>by playing</span></h1>
+      <p class="sub" data-t="sub">Letters, sounds and first words with Hudhud the hoopoe. Ages&nbsp;2&nbsp;to&nbsp;10.</p>
+      <a class="get" href="https://play.google.com/store/apps/details?id=com.app.haraka&amp;utm_source=website&amp;utm_campaign=download_page"><img src="badges/en.png" alt="Get it on Google Play" width="564" height="168" fetchpriority="high"></a>
+      <p class="facts" data-t="facts">Free to start · No ads · No account</p>
+      <p class="phones" data-t="phones">Works offline. For Android 7 or later</p>
+      <div class="scan"><img src="qr.svg" alt="" width="164" height="164"><span data-t="scan">Scan it with your Android phone</span></div>
+    </div>
+    <div class="demo" aria-hidden="true">
+      <img class="bird" src="pics/hudhud.webp" alt="" width="266" height="360">
+      <div class="stage" id="stage">
+        <img class="pic" id="pic" src="pics/lion.svg" alt="" width="190" height="190">
+        <div class="word" lang="ar"><span class="s">أَ</span><span class="s">سَ</span><span class="s">د</span><span class="w" id="word">أَسَد</span></div>
+      </div>
+    </div>
+  </section></div>
+
+  <div class="film"><a class="play" id="play" href="https://www.youtube.com/watch?v=AX-tSA1ME8k" aria-label="Watch the video on YouTube"><img src="video/en.webp" alt="" width="1280" height="720" loading="lazy"><i><svg viewBox="0 0 24 24" fill="#7A3FC4"><path d="M7 4.2v15.6c0 .9 1 1.5 1.8 1l12.2-7.8c.7-.5.7-1.5 0-2L8.8 3.2C8 2.7 7 3.3 7 4.2z"/></svg></i></a></div>
+
+  <div class="shots" id="shots" tabindex="0" role="group" aria-label="Screenshots"></div>
+</main>
+<footer class="end">
+  <a class="get" href="https://play.google.com/store/apps/details?id=com.app.haraka&amp;utm_source=website&amp;utm_campaign=download_page"><img src="badges/en.png" alt="Get it on Google Play" width="564" height="168" loading="lazy"></a>
+  <p class="small"><a id="privacy" href="../privacy/" data-t="privacy">Privacy policy</a></p>
+  <p class="small" data-t="legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+
+<script>
+(function () {
+  var T = {
+    en: { title: "Get Haraka on Google Play", name: "Haraka", h1: ["Learn Arabic", "by playing"],
+      sub: "Letters, sounds and first words with Hudhud the hoopoe. Ages\u00a02\u00a0to\u00a010.",
+      facts: "Free to start · No ads · No account", phones: "Works offline. For Android 7 or later",
+      iphone: "Haraka is only for Android phones and tablets. It isn’t available for iPhone or iPad.",
+      scan: "Scan it with your Android phone", badge: "Get it on Google Play", shots: "Screenshots", video: "AX-tSA1ME8k", watch: "Watch the video from YouTube",
+      privacy: "Privacy policy", legal: "Google Play and the Google Play logo are trademarks of Google LLC.",
+      alts: ["Learn Arabic with Hudhud", "Hear a sound, find the letter", "Stories that light up", "Let’s explore the whole town",
+             "Build a home for every friend", "Worlds of words to explore", "One small step at a time", "Practice sheets to print"] },
+    ar: { title: "حركة على Google Play", name: "حركة", h1: ["نتعلّم العربية", "ونحن نلعب"],
+      sub: "حروف وأصوات وكلمات أولى مع هدهد. من\u00a0سنتين\u00a0إلى\u00a0عشر\u00a0سنوات.",
+      facts: "البداية مجانية · بلا إعلانات · بلا حساب", phones: "يعمل بلا إنترنت. لنظام Android 7 أو أحدث",
+      iphone: "«حركة» لهواتف Android وأجهزته اللوحية فقط، وليس متوفرًا على iPhone أو iPad.",
+      scan: "امسحوا الرمز بهاتف Android", badge: "احصل عليه من Google Play", shots: "لقطات الشاشة", video: "jX8Ild2VVrU", watch: "شاهدوا الفيديو من YouTube",
+      privacy: "سياسة الخصوصية", legal: "Google Play وشعار Google Play علامتان تجاريتان لشركة Google LLC.",
+      alts: ["نتعلّم العربية مع هدهد", "نسمع الصوت ونجد الحرف", "قصص تُضيء", "هيّا نتجوّل في البلدة",
+             "نبني بيتًا لكل صاحب", "عوالم كلمات نستكشفها", "خطوة صغيرة كل يوم", "أوراق تدريب نطبعها"] }
+  };
+  // The sounds, the word (as said alone), its picture, from the app's own words, and the space over
+  // the word that centres it in its tile (letters and marks are not all as tall).
+  var WORDS = [["أَ", "سَ", "د", "أَسَد", "lion", 35], ["جَ", "مَ", "ل", "جَمَل", "camel", 3], ["بَ", "قَ", "ر", "بَقَر", "cows", 10], ["سَ", "مَ", "ك", "سَمَك", "fishes", 12]];
+  var $ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  var params = new URLSearchParams(location.search);
+  var ua = navigator.userAgent;
+
+  // ---- Language ----
+  var wanted = [params.get("lang")].concat(navigator.languages || [navigator.language]);
+  var lang = "en";
+  for (var i = 0; i < wanted.length; i++) {
+    var l = (wanted[i] || "").slice(0, 2).toLowerCase();
+    if (T.hasOwnProperty(l)) { lang = l; break; }
+  }
+  var t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = t.title;
+  $("#h1 span").forEach(function (e, n) { e.textContent = t.h1[n]; });
+  $("[data-t]").forEach(function (e) { e.textContent = t[e.getAttribute("data-t")]; });
+  $(".get img").forEach(function (e) { e.src = "badges/" + lang + ".png"; e.alt = t.badge; });
+  if (lang === "ar") document.getElementById("privacy").href = "../privacy/#ar";
+  var strip = document.getElementById("shots");
+  strip.setAttribute("aria-label", t.shots);
+  t.alts.forEach(function (alt, n) {
+    var img = new Image(540, 960);
+    img.loading = "lazy"; img.alt = alt; img.src = "shots/" + lang + "-" + (n + 1) + ".webp";
+    strip.appendChild(img);
+  });
+
+  // ---- The video: YouTube is asked for only once it is tapped ----
+  var play = document.getElementById("play");
+  play.href = "https://www.youtube.com/watch?v=" + t.video;
+  play.setAttribute("aria-label", t.watch);
+  play.querySelector("img").src = "video/" + lang + ".webp";
+  play.addEventListener("click", function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var box = document.createElement("div"), film = document.createElement("iframe");
+    box.className = "play";
+    film.title = t.watch;
+    film.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+    film.allowFullscreen = true;
+    film.referrerPolicy = "strict-origin-when-cross-origin";
+    film.src = "https://www.youtube-nocookie.com/embed/" + t.video + "?autoplay=1&playsinline=1&rel=0&hl=" + lang;
+    box.appendChild(film);
+    play.replaceWith(box);
+    film.focus();
+  });
+
+  var iphone = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (iphone) {
+    document.documentElement.className = "iphone";
+    $("[data-t=phones]")[0].textContent = t.iphone;
+  }
+
+  // ---- Where the visitor came from: ?from=, else the app the page is open in, else the page before ----
+  function clean(v) { return (v || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40); }
+  function guess() {
+    if (/Instagram/.test(ua)) return "instagram";
+    if (/FBAN|FBAV|FB_IAB/.test(ua)) return "facebook";
+    if (/TikTok|musical_ly|BytedanceWebview/i.test(ua)) return "tiktok";
+    var tag = clean(params.get("utm_source"));
+    if (tag) return tag === "ig" ? "instagram" : tag;
+    var host = (document.referrer.match(/^https?:\/\/([^\/:]+)/) || [])[1] || "";
+    var known = host.match(/(instagram|facebook|tiktok|reddit|youtube|whatsapp|google|linkedin)\./);
+    return known ? known[1] : "website";
+  }
+  var tags = "&utm_source=" + (clean(params.get("from")) || guess()) +
+    "&utm_campaign=" + (clean(params.get("campaign") || params.get("utm_campaign")) || "download_page");
+  var web = "https://play.google.com/store/apps/details?id=com.app.haraka" + tags;
+  $(".get").forEach(function (a) { a.href = web; });
+
+  // ---- Inside another app's browser (Instagram…) a Play link can open as a web page where nobody is signed in.
+  // Ask the phone for the Play Store app first; if nothing opened, go to the web page after all. ----
+  var inApp = /Android/.test(ua) && /; wv\)|Instagram|FBAN|FBAV|FB_IAB|TikTok|musical_ly|Snapchat|Twitter/i.test(ua);
+  if (inApp) $(".get").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      var left = false, start = Date.now();
+      function gone() { left = true; }
+      document.addEventListener("visibilitychange", gone, { once: true });
+      window.addEventListener("pagehide", gone, { once: true });
+      var frame = document.createElement("iframe");
+      frame.style.display = "none";
+      frame.src = "market://details?id=com.app.haraka" + tags;
+      document.body.appendChild(frame);
+      setTimeout(function () {
+        frame.remove();
+        document.removeEventListener("visibilitychange", gone);
+        window.removeEventListener("pagehide", gone);
+        // A late timer means the page was asleep behind the Play Store.
+        if (!left && !document.hidden && Date.now() - start < 3000) location.href = web;
+      }, 1000);
+    });
+  });
+
+  // ---- The game that plays itself ----
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var stage = document.getElementById("stage"), pic = document.getElementById("pic"), word = document.getElementById("word");
+  var sounds = $(".s"), at = 0;
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  async function next() {
+    at = (at + 1) % WORDS.length;
+    var w = WORDS[at], img = new Image();
+    img.src = "pics/" + w[4] + ".svg";
+    stage.classList.add("near");                       // the word opens into its sounds' places…
+    await wait(220);
+    sounds.forEach(function (s, n) { s.textContent = w[n]; });
+    stage.classList.replace("near", "apart");          // …which are the next word's, apart
+    try { await img.decode(); } catch (e) {}
+    await wait(1700);
+    pic.src = img.src; word.textContent = w[3]; word.style.setProperty("--drop", w[5] + "px");
+    stage.classList.replace("apart", "near");          // they slide together
+    await wait(560);
+    stage.classList.remove("near");                    // and are a word, with its picture
+  }
+  (async function () {
+    for (;;) {
+      await wait(2600);
+      if (!document.hidden) await next();
+    }
+  })();
+})();
+</script>
+</body>
+</html>

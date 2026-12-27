@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Camel">
+  <defs>
+    <path id="farFront" d="M288 282 H312 L310 396 H292 Z"/>
+    <path id="farFrontFoot" d="M288 394 H314 L316 406 Q316 412 310 412 H292 Q286 412 286 406 Z"/>
+    <path id="farHind" d="M226 278 H196 C194 318 196 338 202 352 L204 394 H222 L222 354 C226 336 228 314 226 278 Z"/>
+    <path id="farHindFoot" d="M226 392 H200 L198 406 Q198 412 204 412 H222 Q228 412 228 406 Z"/>
+    <path id="tail" d="M150 230 C128 234 114 252 112 282 H122 C124 260 134 246 152 242 Z"/>
+    <path id="tuft" d="M108 276 C102 288 106 304 117 308 C128 304 130 288 124 276 Z"/>
+    <path id="nearFront" d="M318 282 H348 L344 404 H322 Z"/>
+    <path id="nearFrontFoot" d="M318 402 H348 L350 414 Q350 420 344 420 H322 Q316 420 316 414 Z"/>
+    <path id="nearHind" d="M196 278 H154 C152 318 154 344 160 360 L166 404 H190 L188 362 C196 344 198 316 196 278 Z"/>
+    <path id="nearHindFoot" d="M193 402 H162 L160 414 Q160 420 166 420 H190 Q196 420 196 414 Z"/>
+    <path id="hump" d="M176 220 C178 170 206 134 244 134 C282 134 308 170 310 220 Z"/>
+    <path id="ear" d="M390.8 87.1 C379.3 75.6 379.3 59.5 390.8 50.3 C402.3 57.2 406.9 73.3 402.3 87.1 Z"/>
+    <path id="neck" d="M330 234 C352 212 370 178 382 142 L434 132 C430 182 412 244 372 288 Z"/>
+    <path id="body" d="M140 262 C136 230 160 210 196 208 C240 206 290 208 330 206 C364 204 384 228 384 258 C384 286 366 308 334 310 C290 314 236 314 192 312 C158 310 142 290 140 262 Z"/>
+    <path id="head" d="M374.7 103.2 C377 77.9 400 64.1 429.9 66.4 C457.5 68.7 480.5 82.5 489.7 100.9 C496.6 114.7 489.7 130.8 473.6 135.4 C452.9 140 423 142.3 400 137.7 C383.9 133.1 372.4 121.6 374.7 103.2 Z"/>
+    <clipPath id="bodyClip"><use href="#body"/></clipPath>
+    <!-- Parts that swing while it runs; pivots in the picture's own 512 units. -->
+    <g data-part-def="nearFront" data-pivot="303 296" data-swing="-0.32 4"/>
+    <g data-part-def="farHind" data-pivot="181 292" data-swing="-0.32 4"/>
+    <g data-part-def="farFront" data-pivot="270 296" data-swing="0.32 4"/>
+    <g data-part-def="nearHind" data-pivot="144 292" data-swing="0.32 4"/>
+    <g data-part-def="tail" data-pivot="118 238" data-swing="0.4 5"/>
+    <g data-part-def="head" data-pivot="376 138" data-swing="0.1 2"/>
+    <g data-part-def="ear" data-pivot="365 87" data-swing="-0.3 3 0.8" data-parent="head"/>
+  </defs>
+
+  <g transform="translate(-30 0)" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="256" cy="428" rx="140" ry="9" fill="#4A3A30" opacity="0.10"/>
+
+    <!-- far legs -->
+    <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="10">
+      <use href="#farFront" data-part="farFront"/><use href="#farFrontFoot" data-part="farFront"/>
+      <use href="#farHind" data-part="farHind"/><use href="#farHindFoot" data-part="farHind"/>
+    </g>
+    <g data-role="coat">
+      <use href="#farFront" fill="#C9944F" data-part="farFront"/><use href="#farHind" fill="#C9944F" data-part="farHind"/>
+      <use href="#farFrontFoot" fill="#8A6F5E" data-part="farFront"/><use href="#farHindFoot" fill="#8A6F5E" data-part="farHind"/>
+    </g>
+    <path d="M292 395 H310" stroke="#4A3A30" stroke-width="5" fill="none" data-part="farFront"/>
+    <path d="M204 393 H222" stroke="#4A3A30" stroke-width="5" fill="none" data-part="farHind"/>
+
+    <!-- main silhouette: outline underlay, then the coat over it -->
+    <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="10">
+      <use href="#tail" data-part="tail"/><use href="#tuft" data-part="tail"/>
+      <use href="#nearFront" data-part="nearFront"/><use href="#nearFrontFoot" data-part="nearFront"/>
+      <use href="#nearHind" data-part="nearHind"/><use href="#nearHindFoot" data-part="nearHind"/>
+      <use href="#ear" data-part="ear"/>
+      <use href="#hump"/><use href="#neck"/><use href="#body"/>
+      <use href="#head" data-part="head"/>
+    </g>
+    <g data-role="coat" fill="#E5B06A">
+      <use href="#tail" data-part="tail"/><use href="#tuft" fill="#A8794F" data-part="tail"/>
+      <use href="#nearFront" data-part="nearFront"/><use href="#nearHind" data-part="nearHind"/>
+      <use href="#ear" data-part="ear"/>
+      <use href="#hump"/><use href="#neck"/><use href="#body"/>
+      <use href="#head" data-part="head"/>
+      <use href="#nearFrontFoot" fill="#A8794F" data-part="nearFront"/><use href="#nearHindFoot" fill="#A8794F" data-part="nearHind"/>
+    </g>
+    <path d="M322 403 H344" stroke="#4A3A30" stroke-width="5" fill="none" data-part="nearFront"/>
+    <path d="M166 403 H190" stroke="#4A3A30" stroke-width="5" fill="none" data-part="nearHind"/>
+    <path d="M388.5 77.9 C386.2 71 387.4 64.1 390.8 59.5 C395.4 64.1 397.7 71 396.6 77.9 Z" fill="#F2A9A0" data-part="ear"/>
+
+    <!-- soft shading: faint, so a colouring sheet leaves it out -->
+    <ellipse cx="262" cy="322" rx="140" ry="30" fill="#C9944F" opacity="0.40" clip-path="url(#bodyClip)"/>
+
+    <!-- thigh line -->
+    <path d="M176 270 C186 286 190 304 186 322" fill="none" stroke="#4A3A30" stroke-width="5" data-part="nearHind"/>
+
+    <!-- face -->
+    <g data-part="head">
+      <ellipse cx="429.9" cy="94.0" rx="10" ry="12" fill="#3A2C24"/>
+      <circle cx="433.4" cy="89.0" r="4" fill="#FFFFFF"/>
+      <circle cx="426.9" cy="99.0" r="1.8" fill="#FFFFFF"/>
+      <ellipse cx="448.3" cy="119.3" rx="12" ry="7" fill="#EF8F86" opacity="0.45"/>
+      <path d="M475.9 96.3 q4 -3 8 0" fill="none" stroke="#4A3A30" stroke-width="5"/>
+      <path d="M459.8 126.2 q11 6 22 -2" fill="none" stroke="#4A3A30" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

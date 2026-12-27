@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Fish (two of them)">
+  <!-- سَمَك, fish as many: two of the fish (fish.svg), the same clownfish
+       (owner, Dec 2026: "the Arabic version is plural, so add 2 fishes"). -->
+  <defs>
+    <path id="tail" d="M164 250 C142 224 114 196 88 182 C74 174 62 182 64 196 C68 224 76 250 86 270 C76 290 68 316 64 344 C62 358 74 366 88 358 C114 344 142 316 164 290 Z"/>
+    <path id="topFin" d="M206 196 C206 154 234 124 272 118 C306 113 334 130 344 160 L340 196 Z"/>
+    <path id="body" d="M416 272 C416 210 356 164 276 164 C210 164 166 200 142 242 C136 256 136 288 142 302 C166 344 210 380 276 380 C356 380 416 334 416 272 Z"/>
+    <path id="band1" d="M214 140 C186 204 186 340 214 404 L242 404 C214 340 214 204 242 140 Z"/>
+    <path id="band2" d="M298 140 C272 204 272 340 298 404 L324 404 C298 340 298 204 324 140 Z"/>
+    <clipPath id="bodyClip"><use href="#body"/></clipPath>
+    <!-- Parts that move while they swim, each fish its own; pivots in the picture's 512 units. -->
+    <g data-part-def="tail1" data-pivot="299.8 211.6" data-swing="0.35 4 0"/>
+    <g data-part-def="topFin1" data-pivot="383.8 155.6" data-swing="0.12 4 0.5"/>
+    <g data-part-def="fin1" data-pivot="420.2 232.6" data-swing="0.3 4 0.3"/>
+    <g data-part-def="tail2" data-pivot="93.8 371.6" data-swing="0.35 4 1.6"/>
+    <g data-part-def="topFin2" data-pivot="177.8 315.6" data-swing="0.12 4 2.1"/>
+    <g data-part-def="fin2" data-pivot="214.2 392.6" data-swing="0.3 4 1.9"/>
+  </defs>
+
+  <!-- fish 1: the big one, up on the right -->
+  <g transform="translate(206 10) scale(0.7)">
+  <g transform="translate(-10 8)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- tail and the fin on the back, behind the body -->
+    <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="10">
+      <use href="#tail" data-part="tail1"/>
+      <use href="#topFin" data-part="topFin1"/>
+    </g>
+    <g data-role="coat" fill="#E8893A">
+      <use href="#tail" data-part="tail1"/>
+      <use href="#topFin" data-part="topFin1"/>
+    </g>
+    <path d="M140 256 C124 240 108 228 92 220 M140 288 C124 304 108 316 92 324" fill="none" stroke="#4A3A30" stroke-width="5" data-part="tail1"/>
+    <path d="M250 150 C262 140 278 136 294 138" fill="none" stroke="#4A3A30" stroke-width="5" data-part="topFin1"/>
+
+    <!-- body -->
+    <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="10">
+      <use href="#body"/>
+    </g>
+    <g data-role="coat" fill="#F4A94B">
+      <use href="#body"/>
+    </g>
+
+    <!-- soft shading under the belly: faint, so a colouring sheet leaves it out -->
+    <ellipse cx="282" cy="384" rx="160" ry="44" fill="#E8893A" opacity="0.35" clip-path="url(#bodyClip)"/>
+
+    <!-- stripes -->
+    <use href="#band1" fill="#FFF1DE" stroke="#4A3A30" stroke-width="5" clip-path="url(#bodyClip)"/>
+    <use href="#band2" fill="#FFF1DE" stroke="#4A3A30" stroke-width="5" clip-path="url(#bodyClip)"/>
+
+    <!-- side fin -->
+    <path d="M330 298 C314 286 286 290 270 308 C262 318 266 332 280 332 C300 332 318 322 330 310 C334 305 334 301 330 298 Z" fill="#E8893A" stroke="#4A3A30" stroke-width="5" data-part="fin1"/>
+
+    <!-- face -->
+    <ellipse cx="354" cy="240" rx="11" ry="13" fill="#3A2C24"/>
+    <circle cx="358" cy="234.5" r="4.2" fill="#FFFFFF"/>
+    <circle cx="350.5" cy="245.5" r="1.9" fill="#FFFFFF"/>
+    <ellipse cx="376" cy="270" rx="12" ry="7" fill="#EF8F86" opacity="0.45"/>
+    <path d="M384 296 Q397 306 410 296" fill="none" stroke="#4A3A30" stroke-width="5"/>
+  </g>
+  </g>
+  <!-- fish 2: the second, down on the left -->
+  <g transform="translate(0 170) scale(0.7)">
+  <g transform="translate(-10 8)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- tail and the fin on the back, behind the body -->
+    <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="10">
+      <use href="#tail" data-part="tail2"/>
+      <use href="#topFin" data-part="topFin2"/>
+    </g>
+    <g data-role="coat" fill="#E8893A">
+      <use href="#tail" data-part="tail2"/>
+      <use href="#topFin" data-part="topFin2"/>
+    </g>
+    <path d="M140 256 C124 240 108 228 92 220 M140 288 C124 304 108 316 92 324" fill="none" stroke="#4A3A30" stroke-width="5" data-part="tail2"/>
+    <path d="M250 150 C262 140 278 136 294 138" fill="none" stroke="#4A3A30" stroke-width="5" data-part="topFin2"/>
+
+    <!-- body -->
+    <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="10">
+      <use href="#body"/>
+    </g>
+    <g data-role="coat" fill="#F4A94B">
+      <use href="#body"/>
+    </g>
+
+    <!-- soft shading under the belly: faint, so a colouring sheet leaves it out -->
+    <ellipse cx="282" cy="384" rx="160" ry="44" fill="#E8893A" opacity="0.35" clip-path="url(#bodyClip)"/>
+
+    <!-- stripes -->
+    <use href="#band1" fill="#FFF1DE" stroke="#4A3A30" stroke-width="5" clip-path="url(#bodyClip)"/>
+    <use href="#band2" fill="#FFF1DE" stroke="#4A3A30" stroke-width="5" clip-path="url(#bodyClip)"/>
+
+    <!-- side fin -->
+    <path d="M330 298 C314 286 286 290 270 308 C262 318 266 332 280 332 C300 332 318 322 330 310 C334 305 334 301 330 298 Z" fill="#E8893A" stroke="#4A3A30" stroke-width="5" data-part="fin2"/>
+
+    <!-- face -->
+    <ellipse cx="354" cy="240" rx="11" ry="13" fill="#3A2C24"/>
+    <circle cx="358" cy="234.5" r="4.2" fill="#FFFFFF"/>
+    <circle cx="350.5" cy="245.5" r="1.9" fill="#FFFFFF"/>
+    <ellipse cx="376" cy="270" rx="12" ry="7" fill="#EF8F86" opacity="0.45"/>
+    <path d="M384 296 Q397 306 410 296" fill="none" stroke="#4A3A30" stroke-width="5"/>
+  </g>
+  </g>
+
+  <!-- bubbles, from the big fish's mouth -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="500" cy="178" r="9" fill="#D6EEFA" stroke="#4A3A30" stroke-width="4"/>
+    <circle cx="494" cy="146" r="6" fill="#D6EEFA" stroke="#4A3A30" stroke-width="4"/>
+  </g>
+</svg>

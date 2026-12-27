@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cows">
+  <defs>
+    <!-- بَقَر, cows as many: three of the cow (cow.svg), two behind and one
+         in front, the one on the right brown with white patches, all facing
+         left on a strip of grass. -->
+    <path id="farFront" d="M238 316 H264 L262 396 H240 Z"/>
+    <path id="farFrontHoof" d="M239 394 H263 L265 410 Q265 414 261 414 H241 Q237 414 237 410 Z"/>
+    <path id="farHind" d="M326 300 H358 C360 326 358 342 352 354 L350 396 H330 L330 358 C326 340 324 322 326 300 Z"/>
+    <path id="farHindHoof" d="M329 394 H351 L353 410 Q353 414 349 414 H331 Q327 414 327 410 Z"/>
+    <path id="tail" d="M416 240 C436 264 446 300 446 350 H436 C436 304 428 272 408 250 Z"/>
+    <path id="tuft" d="M433 344 C424 358 428 382 441 388 C454 382 458 358 449 344 Z"/>
+    <path id="nearFront" d="M196 316 H230 L228 404 H200 Z"/>
+    <path id="nearFrontHoof" d="M199 402 H229 L231 418 Q231 422 227 422 H201 Q197 422 197 418 Z"/>
+    <path id="nearHind" d="M360 296 H406 C408 324 406 346 400 362 L396 404 H368 L370 364 C362 346 358 322 360 296 Z"/>
+    <path id="nearHindHoof" d="M367 402 H397 L399 418 Q399 422 395 422 H369 Q365 422 365 418 Z"/>
+    <path id="teats" d="M304 360 H312 V378 Q308 383 304 378 Z M318 362 H326 V381 Q322 386 318 381 Z M332 360 H340 V378 Q336 383 332 378 Z"/>
+    <path id="udder" d="M294 336 C294 360 306 372 322 372 C338 372 350 360 350 336 Z"/>
+    <path id="body" d="M178 276 C176 238 200 218 238 218 C290 220 340 212 378 214 C412 216 432 240 432 276 C432 316 412 344 376 346 C330 350 280 350 236 346 C200 342 180 316 178 276 Z"/>
+    <path id="hornL" d="M108 126 C96 112 90 96 94 78 C104 86 114 100 126 116 Z"/>
+    <path id="hornR" d="M172 126 C184 112 190 96 186 78 C176 86 166 100 154 116 Z"/>
+    <path id="earL" d="M100 148 C82 138 58 138 42 152 C56 168 80 172 100 166 Z"/>
+    <path id="earR" d="M180 148 C198 138 222 138 238 152 C224 168 200 172 180 166 Z"/>
+    <path id="head" d="M140 108 C172 108 194 130 194 164 C194 190 188 212 182 230 H98 C92 212 86 190 86 164 C86 130 108 108 140 108 Z"/>
+    <ellipse id="muzzle" cx="140" cy="248" rx="58" ry="38"/>
+    <clipPath id="bodyClip"><use href="#body"/></clipPath>
+    <clipPath id="headClip"><use href="#head"/></clipPath>
+    <!-- Parts that swing while they run, each cow its own; pivots in the picture's own 512 units. -->
+    <g data-part-def="nearFront1" data-pivot="112.0 242.0" data-swing="0.32 4 0.0"/>
+    <g data-part-def="farHind1" data-pivot="171.3 237.4" data-swing="0.32 4 0.0"/>
+    <g data-part-def="farFront1" data-pivot="129.5 242.0" data-swing="-0.32 4 0.0"/>
+    <g data-part-def="nearHind1" data-pivot="190.2 236.4" data-swing="-0.32 4 0.0"/>
+    <g data-part-def="tail1" data-pivot="206.3 206.1" data-swing="0.35 5 0.0"/>
+    <g data-part-def="head1" data-pivot="93.1 206.1" data-swing="0.1 2 0.0"/>
+    <g data-part-def="earL1" data-pivot="58.2 164.2" data-swing="0.3 3 0.8" data-parent="head1"/>
+    <g data-part-def="earR1" data-pivot="98.6 164.2" data-swing="-0.3 3 0.8" data-parent="head1"/>
+    <g data-part-def="nearFront2" data-pivot="348.0 228.0" data-swing="0.32 4 1.1"/>
+    <g data-part-def="farHind2" data-pivot="407.3 223.4" data-swing="0.32 4 1.1"/>
+    <g data-part-def="farFront2" data-pivot="365.5 228.0" data-swing="-0.32 4 1.1"/>
+    <g data-part-def="nearHind2" data-pivot="426.2 222.4" data-swing="-0.32 4 1.1"/>
+    <g data-part-def="tail2" data-pivot="442.3 192.1" data-swing="0.35 5 1.1"/>
+    <g data-part-def="head2" data-pivot="329.1 192.1" data-swing="0.1 2 1.1"/>
+    <g data-part-def="earL2" data-pivot="294.2 150.2" data-swing="0.3 3 1.9" data-parent="head2"/>
+    <g data-part-def="earR2" data-pivot="334.6 150.2" data-swing="-0.3 3 1.9" data-parent="head2"/>
+    <g data-part-def="nearFront3" data-pivot="241.5 387.1" data-swing="0.32 4 2.2"/>
+    <g data-part-def="farHind3" data-pivot="316.4 381.3" data-swing="0.32 4 2.2"/>
+    <g data-part-def="farFront3" data-pivot="263.6 387.1" data-swing="-0.32 4 2.2"/>
+    <g data-part-def="nearHind3" data-pivot="340.1 380.1" data-swing="-0.32 4 2.2"/>
+    <g data-part-def="tail3" data-pivot="360.4 341.8" data-swing="0.35 5 2.2"/>
+    <g data-part-def="head3" data-pivot="217.8 341.8" data-swing="0.1 2 2.2"/>
+    <g data-part-def="earL3" data-pivot="173.7 289.1" data-swing="0.3 3 3.0" data-parent="head3"/>
+    <g data-part-def="earR3" data-pivot="224.7 289.1" data-swing="-0.3 3 3.0" data-parent="head3"/>
+  </defs>
+
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M20 250 C120 228 380 226 492 244 V462 C492 472 484 480 474 480 H38 C28 480 20 472 20 462 Z" fill="#D9EDC0"/>
+    <path d="M24 452 C120 432 392 432 488 452 C492 466 480 476 466 476 H46 C32 476 20 466 24 452 Z" fill="#B7DC8E"/>
+    <ellipse cx="128" cy="292" rx="78" ry="6" fill="#4A3A30" opacity="0.10"/>
+    <ellipse cx="364" cy="276" rx="78" ry="6" fill="#4A3A30" opacity="0.10"/>
+    <ellipse cx="292" cy="448" rx="96" ry="7" fill="#4A3A30" opacity="0.12"/>
+
+    <!-- cow 1 -->
+    <g transform="translate(14 92) scale(0.46)">
+
+      <!-- far legs -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="19.6">
+        <use href="#farFront" data-part="farFront1"/><use href="#farFrontHoof" data-part="farFront1"/>
+        <use href="#farHind" data-part="farHind1"/><use href="#farHindHoof" data-part="farHind1"/>
+      </g>
+      <g data-role="coat">
+        <use href="#farFront" fill="#E6DCCC" data-part="farFront1"/><use href="#farHind" fill="#E6DCCC" data-part="farHind1"/>
+        <use href="#farFrontHoof" fill="#4E433D" data-part="farFront1"/><use href="#farHindHoof" fill="#4E433D" data-part="farHind1"/>
+      </g>
+      <path d="M240 393 H262" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="farFront1"/>
+      <path d="M330 393 H350" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="farHind1"/>
+
+      <!-- main silhouette: outline underlay, then the coat over it -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="19.6">
+        <use href="#tail" data-part="tail1"/><use href="#tuft" data-part="tail1"/>
+        <use href="#nearFront" data-part="nearFront1"/><use href="#nearFrontHoof" data-part="nearFront1"/>
+        <use href="#nearHind" data-part="nearHind1"/><use href="#nearHindHoof" data-part="nearHind1"/>
+        <use href="#teats"/><use href="#udder"/>
+        <use href="#body"/>
+      </g>
+      <g data-role="coat" fill="#FBF7EF">
+        <use href="#tail" data-part="tail1"/><use href="#tuft" fill="#54463F" data-part="tail1"/>
+        <use href="#nearFront" data-part="nearFront1"/><use href="#nearHind" data-part="nearHind1"/>
+        <use href="#teats" fill="#F2A9A0"/><use href="#udder" fill="#F7C6C0"/>
+        <use href="#body"/>
+        <use href="#nearFrontHoof" fill="#5E514A" data-part="nearFront1"/><use href="#nearHindHoof" fill="#5E514A" data-part="nearHind1"/>
+      </g>
+      <path d="M200 403 H228" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="nearFront1"/>
+      <path d="M368 403 H396" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="nearHind1"/>
+
+      <!-- soft shading: faint, so a colouring sheet leaves it out -->
+      <ellipse cx="300" cy="356" rx="140" ry="28" fill="#E0D1BC" opacity="0.45" clip-path="url(#bodyClip)"/>
+
+      <!-- patches -->
+      <g fill="#54463F" clip-path="url(#bodyClip)">
+        <path d="M252 210 C262 238 296 248 322 238 C334 232 338 222 336 210 Z"/>
+        <path d="M388 250 C392 232 414 226 440 232 V304 C420 308 398 300 390 284 C386 274 386 262 388 250 Z"/>
+        <path d="M220 334 C220 314 236 302 256 304 C276 306 286 322 282 344 L282 356 H220 Z"/>
+      </g>
+
+      <!-- thigh line -->
+      <path d="M378 286 C368 304 364 322 368 340" fill="none" stroke="#4A3A30" stroke-width="9.8" data-part="nearHind1"/>
+
+      <!-- head: horns and ears behind it, the muzzle on it -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="19.6">
+        <use href="#hornL" data-part="head1"/><use href="#hornR" data-part="head1"/>
+        <use href="#earL" data-part="earL1"/><use href="#earR" data-part="earR1"/>
+        <use href="#head" data-part="head1"/><use href="#muzzle" data-part="head1"/>
+      </g>
+      <g data-role="coat" fill="#FBF7EF">
+        <use href="#hornL" fill="#E8C48A" data-part="head1"/><use href="#hornR" fill="#E8C48A" data-part="head1"/>
+        <use href="#earL" data-part="earL1"/><use href="#earR" data-part="earR1"/>
+        <use href="#head" data-part="head1"/><use href="#muzzle" fill="#F7C6C0" data-part="head1"/>
+      </g>
+      <path d="M88 156 C76 150 64 150 54 154 C64 162 78 164 90 162 Z" fill="#F2A9A0" data-part="earL1"/>
+      <path d="M192 156 C204 150 216 150 226 154 C216 162 202 164 190 162 Z" fill="#F2A9A0" data-part="earR1"/>
+
+      <g data-part="head1">
+        <path d="M150 104 C152 126 168 140 192 140 H204 V100 Z" fill="#54463F" clip-path="url(#headClip)"/>
+        <path d="M95 223 C110 212 124 210 140 210 C156 210 170 212 185 223" fill="none" stroke="#4A3A30" stroke-width="9.8"/>
+        <ellipse cx="120" cy="248" rx="7" ry="9" fill="#D9837D"/>
+        <ellipse cx="160" cy="248" rx="7" ry="9" fill="#D9837D"/>
+        <path d="M128 270 q12 7 24 0" fill="none" stroke="#4A3A30" stroke-width="9.8"/>
+        <ellipse cx="116" cy="166" rx="10" ry="12" fill="#3A2C24"/>
+        <circle cx="119.5" cy="161" r="4" fill="#FFFFFF"/>
+        <circle cx="113" cy="171" r="1.8" fill="#FFFFFF"/>
+        <ellipse cx="164" cy="166" rx="10" ry="12" fill="#3A2C24"/>
+        <circle cx="167.5" cy="161" r="4" fill="#FFFFFF"/>
+        <circle cx="161" cy="171" r="1.8" fill="#FFFFFF"/>
+        <ellipse cx="102" cy="194" rx="11" ry="6.5" fill="#EF8F86" opacity="0.45"/>
+        <ellipse cx="178" cy="194" rx="11" ry="6.5" fill="#EF8F86" opacity="0.45"/>
+      </g>
+    </g>
+    <!-- cow 2 -->
+    <g transform="translate(250 78) scale(0.46)">
+
+      <!-- far legs -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="19.6">
+        <use href="#farFront" data-part="farFront2"/><use href="#farFrontHoof" data-part="farFront2"/>
+        <use href="#farHind" data-part="farHind2"/><use href="#farHindHoof" data-part="farHind2"/>
+      </g>
+      <g data-role="coat">
+        <use href="#farFront" fill="#B98250" data-part="farFront2"/><use href="#farHind" fill="#B98250" data-part="farHind2"/>
+        <use href="#farFrontHoof" fill="#4E433D" data-part="farFront2"/><use href="#farHindHoof" fill="#4E433D" data-part="farHind2"/>
+      </g>
+      <path d="M240 393 H262" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="farFront2"/>
+      <path d="M330 393 H350" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="farHind2"/>
+
+      <!-- main silhouette: outline underlay, then the coat over it -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="19.6">
+        <use href="#tail" data-part="tail2"/><use href="#tuft" data-part="tail2"/>
+        <use href="#nearFront" data-part="nearFront2"/><use href="#nearFrontHoof" data-part="nearFront2"/>
+        <use href="#nearHind" data-part="nearHind2"/><use href="#nearHindHoof" data-part="nearHind2"/>
+        <use href="#teats"/><use href="#udder"/>
+        <use href="#body"/>
+      </g>
+      <g data-role="coat" fill="#D9A46C">
+        <use href="#tail" data-part="tail2"/><use href="#tuft" fill="#7A4E2E" data-part="tail2"/>
+        <use href="#nearFront" data-part="nearFront2"/><use href="#nearHind" data-part="nearHind2"/>
+        <use href="#teats" fill="#F2A9A0"/><use href="#udder" fill="#F7C6C0"/>
+        <use href="#body"/>
+        <use href="#nearFrontHoof" fill="#5E514A" data-part="nearFront2"/><use href="#nearHindHoof" fill="#5E514A" data-part="nearHind2"/>
+      </g>
+      <path d="M200 403 H228" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="nearFront2"/>
+      <path d="M368 403 H396" stroke="#4A3A30" stroke-width="9.8" fill="none" data-part="nearHind2"/>
+
+      <!-- soft shading: faint, so a colouring sheet leaves it out -->
+      <ellipse cx="300" cy="356" rx="140" ry="28" fill="#B07646" opacity="0.45" clip-path="url(#bodyClip)"/>
+
+      <!-- patches -->
+      <g fill="#FBF7EF" clip-path="url(#bodyClip)">
+        <path d="M252 210 C262 238 296 248 322 238 C334 232 338 222 336 210 Z"/>
+        <path d="M388 250 C392 232 414 226 440 232 V304 C420 308 398 300 390 284 C386 274 386 262 388 250 Z"/>
+        <path d="M220 334 C220 314 236 302 256 304 C276 306 286 322 282 344 L282 356 H220 Z"/>
+      </g>
+
+      <!-- thigh line -->
+      <path d="M378 286 C368 304 364 322 368 340" fill="none" stroke="#4A3A30" stroke-width="9.8" data-part="nearHind2"/>
+
+      <!-- head: horns and ears behind it, the muzzle on it -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="19.6">
+        <use href="#hornL" data-part="head2"/><use href="#hornR" data-part="head2"/>
+        <use href="#earL" data-part="earL2"/><use href="#earR" data-part="earR2"/>
+        <use href="#head" data-part="head2"/><use href="#muzzle" data-part="head2"/>
+      </g>
+      <g data-role="coat" fill="#D9A46C">
+        <use href="#hornL" fill="#E8C48A" data-part="head2"/><use href="#hornR" fill="#E8C48A" data-part="head2"/>
+        <use href="#earL" data-part="earL2"/><use href="#earR" data-part="earR2"/>
+        <use href="#head" data-part="head2"/><use href="#muzzle" fill="#F7C6C0" data-part="head2"/>
+      </g>
+      <path d="M88 156 C76 150 64 150 54 154 C64 162 78 164 90 162 Z" fill="#F2A9A0" data-part="earL2"/>
+      <path d="M192 156 C204 150 216 150 226 154 C216 162 202 164 190 162 Z" fill="#F2A9A0" data-part="earR2"/>
+
+      <g data-part="head2">
+        <path d="M150 104 C152 126 168 140 192 140 H204 V100 Z" fill="#FBF7EF" clip-path="url(#headClip)"/>
+        <path d="M95 223 C110 212 124 210 140 210 C156 210 170 212 185 223" fill="none" stroke="#4A3A30" stroke-width="9.8"/>
+        <ellipse cx="120" cy="248" rx="7" ry="9" fill="#D9837D"/>
+        <ellipse cx="160" cy="248" rx="7" ry="9" fill="#D9837D"/>
+        <path d="M128 270 q12 7 24 0" fill="none" stroke="#4A3A30" stroke-width="9.8"/>
+        <ellipse cx="116" cy="166" rx="10" ry="12" fill="#3A2C24"/>
+        <circle cx="119.5" cy="161" r="4" fill="#FFFFFF"/>
+        <circle cx="113" cy="171" r="1.8" fill="#FFFFFF"/>
+        <ellipse cx="164" cy="166" rx="10" ry="12" fill="#3A2C24"/>
+        <circle cx="167.5" cy="161" r="4" fill="#FFFFFF"/>
+        <circle cx="161" cy="171" r="1.8" fill="#FFFFFF"/>
+        <ellipse cx="102" cy="194" rx="11" ry="6.5" fill="#EF8F86" opacity="0.45"/>
+        <ellipse cx="178" cy="194" rx="11" ry="6.5" fill="#EF8F86" opacity="0.45"/>
+      </g>
+    </g>
+    <!-- cow 3 -->
+    <g transform="translate(118 198) scale(0.58)">
+
+      <!-- far legs -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="15.5">
+        <use href="#farFront" data-part="farFront3"/><use href="#farFrontHoof" data-part="farFront3"/>
+        <use href="#farHind" data-part="farHind3"/><use href="#farHindHoof" data-part="farHind3"/>
+      </g>
+      <g data-role="coat">
+        <use href="#farFront" fill="#E6DCCC" data-part="farFront3"/><use href="#farHind" fill="#E6DCCC" data-part="farHind3"/>
+        <use href="#farFrontHoof" fill="#4E433D" data-part="farFront3"/><use href="#farHindHoof" fill="#4E433D" data-part="farHind3"/>
+      </g>
+      <path d="M240 393 H262" stroke="#4A3A30" stroke-width="7.8" fill="none" data-part="farFront3"/>
+      <path d="M330 393 H350" stroke="#4A3A30" stroke-width="7.8" fill="none" data-part="farHind3"/>
+
+      <!-- main silhouette: outline underlay, then the coat over it -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="15.5">
+        <use href="#tail" data-part="tail3"/><use href="#tuft" data-part="tail3"/>
+        <use href="#nearFront" data-part="nearFront3"/><use href="#nearFrontHoof" data-part="nearFront3"/>
+        <use href="#nearHind" data-part="nearHind3"/><use href="#nearHindHoof" data-part="nearHind3"/>
+        <use href="#teats"/><use href="#udder"/>
+        <use href="#body"/>
+      </g>
+      <g data-role="coat" fill="#FBF7EF">
+        <use href="#tail" data-part="tail3"/><use href="#tuft" fill="#54463F" data-part="tail3"/>
+        <use href="#nearFront" data-part="nearFront3"/><use href="#nearHind" data-part="nearHind3"/>
+        <use href="#teats" fill="#F2A9A0"/><use href="#udder" fill="#F7C6C0"/>
+        <use href="#body"/>
+        <use href="#nearFrontHoof" fill="#5E514A" data-part="nearFront3"/><use href="#nearHindHoof" fill="#5E514A" data-part="nearHind3"/>
+      </g>
+      <path d="M200 403 H228" stroke="#4A3A30" stroke-width="7.8" fill="none" data-part="nearFront3"/>
+      <path d="M368 403 H396" stroke="#4A3A30" stroke-width="7.8" fill="none" data-part="nearHind3"/>
+
+      <!-- soft shading: faint, so a colouring sheet leaves it out -->
+      <ellipse cx="300" cy="356" rx="140" ry="28" fill="#E0D1BC" opacity="0.45" clip-path="url(#bodyClip)"/>
+
+      <!-- patches -->
+      <g fill="#54463F" clip-path="url(#bodyClip)">
+        <path d="M252 210 C262 238 296 248 322 238 C334 232 338 222 336 210 Z"/>
+        <path d="M388 250 C392 232 414 226 440 232 V304 C420 308 398 300 390 284 C386 274 386 262 388 250 Z"/>
+        <path d="M220 334 C220 314 236 302 256 304 C276 306 286 322 282 344 L282 356 H220 Z"/>
+      </g>
+
+      <!-- thigh line -->
+      <path d="M378 286 C368 304 364 322 368 340" fill="none" stroke="#4A3A30" stroke-width="7.8" data-part="nearHind3"/>
+
+      <!-- head: horns and ears behind it, the muzzle on it -->
+      <g data-role="underlay" fill="#4A3A30" stroke="#4A3A30" stroke-width="15.5">
+        <use href="#hornL" data-part="head3"/><use href="#hornR" data-part="head3"/>
+        <use href="#earL" data-part="earL3"/><use href="#earR" data-part="earR3"/>
+        <use href="#head" data-part="head3"/><use href="#muzzle" data-part="head3"/>
+      </g>
+      <g data-role="coat" fill="#FBF7EF">
+        <use href="#hornL" fill="#E8C48A" data-part="head3"/><use href="#hornR" fill="#E8C48A" data-part="head3"/>
+        <use href="#earL" data-part="earL3"/><use href="#earR" data-part="earR3"/>
+        <use href="#head" data-part="head3"/><use href="#muzzle" fill="#F7C6C0" data-part="head3"/>
+      </g>
+      <path d="M88 156 C76 150 64 150 54 154 C64 162 78 164 90 162 Z" fill="#F2A9A0" data-part="earL3"/>
+      <path d="M192 156 C204 150 216 150 226 154 C216 162 202 164 190 162 Z" fill="#F2A9A0" data-part="earR3"/>
+
+      <g data-part="head3">
+        <path d="M150 104 C152 126 168 140 192 140 H204 V100 Z" fill="#54463F" clip-path="url(#headClip)"/>
+        <path d="M95 223 C110 212 124 210 140 210 C156 210 170 212 185 223" fill="none" stroke="#4A3A30" stroke-width="7.8"/>
+        <ellipse cx="120" cy="248" rx="7" ry="9" fill="#D9837D"/>
+        <ellipse cx="160" cy="248" rx="7" ry="9" fill="#D9837D"/>
+        <path d="M128 270 q12 7 24 0" fill="none" stroke="#4A3A30" stroke-width="7.8"/>
+        <ellipse cx="116" cy="166" rx="10" ry="12" fill="#3A2C24"/>
+        <circle cx="119.5" cy="161" r="4" fill="#FFFFFF"/>
+        <circle cx="113" cy="171" r="1.8" fill="#FFFFFF"/>
+        <ellipse cx="164" cy="166" rx="10" ry="12" fill="#3A2C24"/>
+        <circle cx="167.5" cy="161" r="4" fill="#FFFFFF"/>
+        <circle cx="161" cy="171" r="1.8" fill="#FFFFFF"/>
+        <ellipse cx="102" cy="194" rx="11" ry="6.5" fill="#EF8F86" opacity="0.45"/>
+        <ellipse cx="178" cy="194" rx="11" ry="6.5" fill="#EF8F86" opacity="0.45"/>
+      </g>
+    </g>
+  </g>
+</svg>
